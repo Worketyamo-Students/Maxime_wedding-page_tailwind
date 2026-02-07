@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Montaga&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+:root{
+    --primary-color: #C6754D;
+    --background-color: #FCF9F7;
+    --text-color:#2B1105;
+    --font-family: "Montaga", serif;
+    --small-size: 1.8rem;
+    --regular:2.2rem ;
+    --intermediary:2.4rem;
+    --title:10.1rem;
+}
+
+/* body{
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: var(--font-family);
+    width: 100vw;
+    height: 100vh; 
+    font-size: var(--intermediary);
+    overflow-x: hidden;
+} */
